@@ -118,7 +118,7 @@ job-market-skill-tracker/
 |-- job_market_tracker.sql          tables, data and the queries
 |-- job_postings.csv                the data, readable in the browser
 |-- Job_Postings_Final.xlsx         my original Excel sheet
-|-- q1_data_check.png ... q10_top_paying_jobs.png    query results from MySQL Workbench
+|-- Queries                         query results from MySQL Workbench
 ```
 
 Ameek Singh Panesar
