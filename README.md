@@ -56,43 +56,43 @@ One job asks for several skills, and one skill is asked for by many jobs. So ski
 
 **Q1: Quick check of the data**
 
-![Q1 data check](q1_data_check.png)
+![Q1 data check](Queries/q1_data_check.png)
 
 **Q2: How many skills does a posting ask for?**
 
-![Q2 skills per posting](q2_skills_per_posting.png)
+![Q2 skills per posting](Queries/q2_skills_per_posting.png)
 
 **Q3: Skills asked for together**
 
-![Q3 skill pairs](q3_skill_pairs.png)
+![Q3 skill pairs](Queries/q3_skill_pairs.png)
 
 **Q4: Postings that want Excel, SQL and Power BI together**
 
-![Q4 all three skills](q4_all_three.png)
+![Q4 all three skills](Queries/q4_all_three_skills.png)
 
 **Q5: Job sites and how often they show pay**
 
-![Q5 sites and pay](q5_sites_and_pay.png)
+![Q5 sites and pay](Queries/q5_sites_and_pay.png)
 
 **Q6: Salary bands for jobs**
 
-![Q6 salary bands](q6_salary_bands.png)
+![Q6 salary bands](Queries/q6_salary_bands.png)
 
 **Q7: SQL but not Power BI**
 
-![Q7 SQL without Power BI](q7_sql_no_power_bi.png)
+![Q7 SQL without Power BI](Queries/q7_sql_no_power_bi.png)
 
 **Q8: Average yearly pay by city**
 
-![Q8 pay by city](q8_average_pay.png)
+![Q8 pay by city](Queries/q8_average_pay.png)
 
 **Q9: Internship length and stipend**
 
-![Q9 internship length and stipend](q9_internship_length_stipend.png)
+![Q9 internship length and stipend](Queries/q9_internship_length_stipend.png)
 
 **Q10: Top 10 best-paying jobs**
 
-![Q10 top paying jobs](q10_top_paying_jobs.png)
+![Q10 top paying jobs](Queries/q10_top_paying_jobs.png)
 
 ## How to run it
 
